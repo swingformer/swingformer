@@ -6,7 +6,7 @@ bombs, walls and lights, for Standard, One Saber and No Arrows, from Easy to Exp
 It is small and fast: built for consumer hardware and trained on a single gaming graphics card, it maps a whole song
 with three levels in about 20 seconds.
 
-- Website: https://swingformer.app (source in [`docs/`](docs/))
+- Website: https://swingformer.app (source in [swingformer/website](https://github.com/swingformer/website))
 - YouTube: https://www.youtube.com/@swingformerapp
 - Contact: info@swingformer.app
 
