@@ -7,6 +7,7 @@ It is small and fast: built for consumer hardware and trained on a single gaming
 with three levels in about 20 seconds.
 
 - Website: https://swingformer.app (source in [swingformer/website](https://github.com/swingformer/website))
+- Sample Maps: https://beatsaver.com/profile/421136
 - YouTube: https://www.youtube.com/@swingformerapp
 - Contact: info@swingformer.app
 
